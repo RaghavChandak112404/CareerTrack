@@ -1,0 +1,4 @@
+company,jobTitle,platform,location,salary,status,priority,jobType
+Postman,Platform Engineer,LINKEDIN,"Bengaluru, India","₹22 LPA",APPLIED,HIGH,FULL_TIME
+Frigga Cloud,Software Developer Intern,INTERNSHALA,Remote,"₹25,000/mo",APPLIED,HIGH,INTERNSHIP
+,Invalid Missing Company,INDEED,Remote,,APPLIED,LOW,FULL_TIME
